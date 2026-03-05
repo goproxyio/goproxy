@@ -10,6 +10,7 @@ import (
 	"errors"
 	"fmt"
 	"io"
+	"log"
 	"net/http"
 	"net/url"
 	"strings"
@@ -86,7 +87,9 @@ func proxySumdb(ctx context.Context, host, path string, respChan chan<- *http.Re
 	if err != nil {
 		return
 	}
-	urlPath.Path = path
+
+	urlPath.Path = strings.TrimSuffix(urlPath.Path, "/") + "/" + path
+	log.Printf("[sumdb] proxy request to: %s\n", urlPath.String())
 
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, urlPath.String(), nil)
 	if err != nil {
@@ -94,6 +97,7 @@ func proxySumdb(ctx context.Context, host, path string, respChan chan<- *http.Re
 	}
 	resp, err := http.DefaultClient.Do(req)
 	if err != nil {
+		log.Printf("[sumdb] proxy request error: %v\n", err)
 		return
 	}
 
@@ -103,4 +107,15 @@ func proxySumdb(ctx context.Context, host, path string, respChan chan<- *http.Re
 	case respChan <- resp:
 	}
 
+}
+
+func SetSumdbProxy(proxyHost string) {
+	if proxyHost == "" {
+		return
+	}
+	proxyHost = strings.TrimSuffix(proxyHost, "/")
+	for dbName := range supportedSumDB {
+		proxyURL := proxyHost + "/sumdb/" + dbName + "/"
+		supportedSumDB[dbName] = []string{proxyURL}
+	}
 }

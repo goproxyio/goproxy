@@ -22,7 +22,7 @@ make
 
 ## Started
 
-### Proxy mode    
+### Proxy mode
 
 ```shell
 ./bin/goproxy -listen=0.0.0.0:80 -cacheDir=/tmp/test
@@ -32,7 +32,7 @@ If you run `go get -v pkg` in the proxy machine, you should set a new `GOPATH` w
 
 See [`test/get_test.sh`](./test/get_test.sh).
 
-### Router mode    
+### Router mode
 
 ```shell
 ./bin/goproxy -listen=0.0.0.0:80 -proxy https://goproxy.io
@@ -52,7 +52,7 @@ go get  +-------> |goproxy| +-------> |goproxy.io| +---> golang.org/x/net
                  router mode           proxy mode
 ```
 
-In `Router mode`, use the `-exclude` flag to set a glob pattern. The glob will specify what packages should not try to resolve with the value of `-proxy`. Modules which match the `-exclude` pattern will resolve direct to the repo which 
+In `Router mode`, use the `-exclude` flag to set a glob pattern. The glob will specify what packages should not try to resolve with the value of `-proxy`. Modules which match the `-exclude` pattern will resolve direct to the repo which
 matches the module path.
 
 NOTE: Patterns are matched to the full path specified, not only to the host component.
@@ -60,6 +60,16 @@ NOTE: Patterns are matched to the full path specified, not only to the host comp
 ```shell
 ./bin/goproxy -listen=0.0.0.0:80 -cacheDir=/tmp/test -proxy https://goproxy.io -exclude "*.corp.example.com,rsc.io/private"
 ```
+
+### SumDB Proxy
+
+By default, sumdb (Checksum Database) requests use the same proxy host specified by the `-proxy` flag. You can specify a different sumdb proxy using the `-sumdbProxy` flag:
+
+```shell
+./bin/goproxy -listen=0.0.0.0:80 -proxy https://goproxy.io -sumdbProxy https://goproxy.cn
+```
+
+When the `-sumdbProxy` flag is set, all sumdb requests (including `sum.golang.org`, `sum.golang.google.cn`, and `gosum.io`) will be proxied through the specified host.
 
 ### Private module authentication
 
@@ -77,7 +87,7 @@ This can be done for other git providers as well, following the same pattern
 docker run -d -p80:8081 goproxy/goproxy
 ```
 
-Use the -v flag to persisting the proxy module data (change ___cacheDir___ to your own dir):
+Use the -v flag to persisting the proxy module data (change **_cacheDir_** to your own dir):
 
 ```
 docker run -d -p80:8081 -v cacheDir:/go goproxy/goproxy
@@ -108,27 +118,27 @@ spec:
         app: goproxy
     spec:
       containers:
-      - args:
-        - -proxy
-        - https://goproxy.io
-        - -listen
-        - 0.0.0.0:8081
-        - -cacheDir
-        - /tmp/test
-        - -exclude
-        - github.com/my-org/*
-        image: goproxy/goproxy
-        name: goproxy
-        ports:
-        - containerPort: 8081
-        volumeMounts:
-        - mountPath: /tmp/test
+        - args:
+            - -proxy
+            - https://goproxy.io
+            - -listen
+            - 0.0.0.0:8081
+            - -cacheDir
+            - /tmp/test
+            - -exclude
+            - github.com/my-org/*
+          image: goproxy/goproxy
           name: goproxy
+          ports:
+            - containerPort: 8081
+          volumeMounts:
+            - mountPath: /tmp/test
+              name: goproxy
       volumes:
-      - emptyDir:
-          medium: Memory
-          sizeLimit: 500Mi
-        name: goproxy
+        - emptyDir:
+            medium: Memory
+            sizeLimit: 500Mi
+          name: goproxy
 ```
 
 Deployment (with gitconfig secret):
