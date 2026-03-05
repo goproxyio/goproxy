@@ -34,6 +34,7 @@ import (
 	"time"
 
 	"github.com/goproxyio/goproxy/v2/proxy"
+	"github.com/goproxyio/goproxy/v2/sumdb"
 
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 	"golang.org/x/mod/module"
@@ -43,12 +44,14 @@ var downloadRoot string
 var listen, promListen string
 var cacheDir string
 var proxyHost string
+var sumdbProxy string
 var excludeHost string
 var cacheExpire time.Duration
 
 func init() {
 	flag.StringVar(&excludeHost, "exclude", "", "exclude host pattern, you can exclude internal Git services")
 	flag.StringVar(&proxyHost, "proxy", "", "next hop proxy for Go Modules, recommend use https://goproxy.io")
+	flag.StringVar(&sumdbProxy, "sumdbProxy", "", "sumdb proxy host, default use proxy value")
 	flag.StringVar(&cacheDir, "cacheDir", "", "Go Modules cache dir, default is $GOPATH/pkg/mod/cache/download")
 	flag.StringVar(&listen, "listen", "0.0.0.0:8081", "service listen address")
 	flag.DurationVar(&cacheExpire, "cacheExpire", 5*time.Minute, "Go Modules cache expiration (min), default is 5 min")
@@ -79,6 +82,12 @@ func main() {
 	log.SetFlags(0)
 
 	var handle http.Handler
+
+	if sumdbProxy != "" {
+		log.Printf("SumDBProxy %s\n", sumdbProxy)
+		sumdb.SetSumdbProxy(sumdbProxy)
+	}
+	
 	if proxyHost != "" {
 		log.Printf("ProxyHost %s\n", proxyHost)
 		if excludeHost != "" {

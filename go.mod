@@ -1,6 +1,6 @@
 module github.com/goproxyio/goproxy/v2
 
-go 1.12
+go 1.26
 
 require (
 	github.com/goproxyio/windows v0.0.0-20191126033816-f4a809841617
