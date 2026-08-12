@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "goproxy-edge",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-12",
+  "assets": {
+    "directory": "../../goproxy.io/public",
+    "binding": "ASSETS",
+    "html_handling": "none"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 0.1
+  },
+  "routes": [
+    {
+      "pattern": "goproxy.io/*",
+      "zone_name": "goproxy.io"
+    }
+  ]
+}
