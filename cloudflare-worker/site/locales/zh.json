@@ -1,0 +1,74 @@
+{
+  "title": "Go 模块代理与 GOPROXY 配置指南",
+  "description": "通过 goproxy.io 下载公开 Go 模块，配置 GOPROXY 和 GOPRIVATE，检查代理与校验服务状态。支持 macOS、Linux 和 Windows。",
+  "headline": [
+    "Go 模块代理",
+    "全球就近加速"
+  ],
+  "intro": "免费开源，一行命令即可配置公开 Go 模块的下载与校验。",
+  "status": "网络状态",
+  "start": "快速配置",
+  "faq": "常见问题",
+  "sponsor": "赞助",
+  "language": "语言",
+  "theme": "切换明暗模式",
+  "menu": "菜单",
+  "copy": "复制",
+  "more": "更多配置",
+  "network": "网络状态",
+  "refresh": "刷新",
+  "connection": "服务连接",
+  "proxy": "模块代理",
+  "checksum": "校验数据库",
+  "measured": "响应时间由当前浏览器实测。",
+  "messages": {
+    "copied": "已复制",
+    "manual": "已选中文本，请手动复制",
+    "checking": "检测中",
+    "online": "正常",
+    "failed": "检测失败",
+    "probing": "正在检测服务…",
+    "reachable": "所有服务均可访问",
+    "unavailable": "部分服务检测失败",
+    "checked": "检测时间"
+  },
+  "private": "私有模块",
+  "reset": "恢复默认",
+  "save": "保存到本机的 Go 配置中，后续 Go 命令会沿用此设置。",
+  "bash": "仅在当前 Linux 或 macOS 终端会话中使用代理。",
+  "shell": "仅在当前 PowerShell 会话中使用代理。",
+  "privateHint": "请将示例替换为私有模块前缀，并保留已有的 GOPRIVATE 条目，用逗号分隔。",
+  "resetHint": "移除 Go 保存的代理设置。如果终端也设置了 GOPROXY，请单独移除该环境变量。",
+  "faqItems": {
+    "about": [
+      "goproxy.io 是什么？",
+      "goproxy.io 是免费开源的 Go 模块代理。Go 工具可以通过它获取公开模块的版本信息、go.mod 文件和源码压缩包，无需逐个连接源仓库。"
+    ],
+    "verify": [
+      "如何确认配置已经生效？",
+      "在终端执行 {check}，检查输出是否为 {proxy}。如果 GoLand 中单独设置过 GOPROXY，请同步修改。"
+    ],
+    "fallback": [
+      "命令中的 direct 有什么作用？",
+      "代理返回 404 或 410 时，Go 会尝试直接从源码仓库下载模块。超时或其他错误不会触发这个逗号分隔的回退选项。"
+    ],
+    "private": [
+      "私有仓库也走代理吗？",
+      "请在下载前设置 GOPRIVATE。默认情况下，匹配的模块会绕过公共代理和公共校验数据库。如果你还设置了 GONOPROXY 或 GONOSUMDB，请一并检查。"
+    ],
+    "sumdb": [
+      "需要修改 GOSUMDB 吗？",
+      "通常无需修改。goproxy.io 支持转发 sum.golang.org 校验请求，Go 会继续验证模块内容。"
+    ],
+    "help": [
+      "下载失败怎么办？",
+      "先检查上方网络状态，再运行 {check} 确认配置。核对模块路径和版本。如果仍然失败，请移除错误信息中的敏感内容后[提交问题]。"
+    ]
+  },
+  "support": "帮助 goproxy.io 持续提供免费服务。",
+  "qr": "地址二维码",
+  "contact": "联系我们",
+  "license": "MIT 许可证",
+  "notFound": "页面不存在",
+  "home": "返回首页"
+}

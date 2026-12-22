@@ -1,0 +1,74 @@
+{
+  "title": "Go 模組代理與 GOPROXY 設定指南",
+  "description": "透過 goproxy.io 下載公開的 Go 模組，設定 GOPROXY 與 GOPRIVATE，檢查代理和驗證服務的狀態。支援 macOS、Linux 與 Windows。",
+  "headline": [
+    "Go 模組代理",
+    "全球就近加速"
+  ],
+  "intro": "免費開放原始碼，只要一行指令就能設定公開 Go 模組的下載與驗證。",
+  "status": "網路狀態",
+  "start": "快速設定",
+  "faq": "常見問題",
+  "sponsor": "贊助",
+  "language": "語言",
+  "theme": "切換明暗模式",
+  "menu": "選單",
+  "copy": "複製",
+  "more": "更多設定",
+  "network": "網路狀態",
+  "refresh": "重新整理",
+  "connection": "服務連線",
+  "proxy": "模組代理",
+  "checksum": "校驗碼資料庫",
+  "measured": "回應時間由目前的瀏覽器實際測量。",
+  "messages": {
+    "copied": "已複製",
+    "manual": "已選取文字，請手動複製",
+    "checking": "檢查中",
+    "online": "正常",
+    "failed": "檢查失敗",
+    "probing": "正在檢查服務…",
+    "reachable": "所有服務皆可連線",
+    "unavailable": "部分服務檢查失敗",
+    "checked": "檢查時間"
+  },
+  "private": "私有模組",
+  "reset": "還原預設值",
+  "save": "將設定儲存至本機，之後執行的 Go 指令都會使用此代理。",
+  "bash": "僅在目前的 Linux 或 macOS 終端機工作階段中使用代理。",
+  "shell": "僅在目前的 PowerShell 工作階段中使用代理。",
+  "privateHint": "請將範例換成私有模組的路徑前綴，並保留現有的 GOPRIVATE 項目，以半形逗號分隔。",
+  "resetHint": "移除 Go 儲存的代理設定。如果終端機也設定了 GOPROXY，請另外清除該環境變數。",
+  "faqItems": {
+    "about": [
+      "什麼是 goproxy.io？",
+      "goproxy.io 是免費且開放原始碼的 Go 模組代理。Go 工具可透過它取得公開模組的版本資訊、go.mod 檔案和原始碼壓縮檔，無須逐一連線至原始碼儲存庫。"
+    ],
+    "verify": [
+      "如何確認設定已生效？",
+      "在終端機執行 {check}，確認輸出是否為 {proxy}。請檢查終端機或 GoLand 是否覆寫了這項設定。"
+    ],
+    "fallback": [
+      "指令中的 direct 有什麼作用？",
+      "當代理傳回 404 或 410 時，Go 會嘗試直接連線至原始碼儲存庫。使用逗號分隔時，逾時或其他錯誤會中斷下載。"
+    ],
+    "private": [
+      "可以使用私有儲存庫嗎？",
+      "下載前請先設定 GOPRIVATE。預設情況下，符合的模組路徑會略過公開代理與公開校驗碼資料庫。如果另有設定 GONOPROXY 或 GONOSUMDB，請一併檢查。"
+    ],
+    "sumdb": [
+      "需要修改 GOSUMDB 嗎？",
+      "通常不需要。goproxy.io 會將驗證請求轉送至 sum.golang.org，讓 Go 繼續驗證模組內容。"
+    ],
+    "help": [
+      "下載失敗時該怎麼辦？",
+      "先檢查網路狀態與 {check} 的輸出，再確認模組路徑和版本。如果仍無法下載，請移除錯誤訊息中的敏感資訊後[回報問題]。"
+    ]
+  },
+  "support": "協助我們持續免費提供 goproxy.io 服務。",
+  "qr": "地址 QR Code",
+  "contact": "聯絡我們",
+  "license": "MIT 授權條款",
+  "notFound": "找不到頁面",
+  "home": "回首頁"
+}

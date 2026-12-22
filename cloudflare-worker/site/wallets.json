@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Bitcoin",
+    "src": "/assets/btc.svg",
+    "address": "34Z4KN8k5iHLrauGoiuGx3RBBruKPWetxv"
+  },
+  {
+    "name": "USDT (ERC20)",
+    "src": "/assets/erc20.svg",
+    "address": "0xA1aAd40db76367e43e11BBfbB4851cc73FCDe4FA"
+  },
+  {
+    "name": "Solana",
+    "src": "/assets/sol.svg",
+    "address": "AN9yScjd5ZeVQYygXcQ6YiwsNehhmJQ8awwz2MjkExFp"
+  },
+  {
+    "name": "USDT (TRC20)",
+    "src": "/assets/trc20.svg",
+    "address": "TTuFcE1cTEzeHVZ66P7XLu8a2zNKnWVknE"
+  }
+]

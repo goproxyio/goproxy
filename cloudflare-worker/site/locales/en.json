@@ -1,0 +1,74 @@
+{
+  "title": "Go module proxy and GOPROXY setup",
+  "description": "Download public Go modules with goproxy.io. Configure GOPROXY on macOS, Linux or Windows, exclude private modules and check proxy and checksum service status.",
+  "headline": [
+    "Go modules,",
+    "delivered globally."
+  ],
+  "intro": "A free, open-source proxy for downloading and verifying public Go modules.",
+  "status": "Status",
+  "start": "Quick start",
+  "faq": "FAQ",
+  "sponsor": "Sponsor",
+  "language": "Language",
+  "theme": "Toggle theme",
+  "menu": "Menu",
+  "copy": "Copy",
+  "more": "More options",
+  "network": "Network status",
+  "refresh": "Refresh",
+  "connection": "Connectivity",
+  "proxy": "Module proxy",
+  "checksum": "Checksum database",
+  "measured": "Response times measured from your browser.",
+  "messages": {
+    "copied": "Copied",
+    "manual": "Text selected. Copy manually.",
+    "checking": "Checking",
+    "online": "Online",
+    "failed": "Check failed",
+    "probing": "Checking services…",
+    "reachable": "All services reachable",
+    "unavailable": "Some checks failed",
+    "checked": "Checked at"
+  },
+  "private": "Private modules",
+  "reset": "Reset",
+  "save": "Save the proxy setting for future Go commands on this machine.",
+  "bash": "Use the proxy in this terminal session on Linux or macOS.",
+  "shell": "Use the proxy in this PowerShell session.",
+  "privateHint": "Replace the example with your private module prefix. Include any existing GOPRIVATE entries, separated by commas.",
+  "resetHint": "Remove the saved proxy setting. If your shell also sets GOPROXY, clear that variable separately.",
+  "faqItems": {
+    "about": [
+      "What is goproxy.io?",
+      "goproxy.io lets the Go toolchain download public modules without contacting each source repository directly. It serves version information, go.mod files and source archives."
+    ],
+    "verify": [
+      "How do I check my configuration?",
+      "Run {check} and look for {proxy}. Check for overrides in your shell or GoLand settings."
+    ],
+    "fallback": [
+      "What does “direct” do?",
+      "If the proxy returns 404 or 410, Go tries the source repository directly. With a comma separator, timeouts and other errors stop the download."
+    ],
+    "private": [
+      "Can I use private repositories?",
+      "Set GOPRIVATE before downloading private modules. Matching paths bypass public proxies and the public checksum database by default. Check GONOPROXY and GONOSUMDB if you have set them separately."
+    ],
+    "sumdb": [
+      "Do I need to change GOSUMDB?",
+      "Usually no. The proxy forwards requests to sum.golang.org, so Go can continue verifying module contents."
+    ],
+    "help": [
+      "What if a download fails?",
+      "Check the network status above and run {check}. Verify the module path and version. If the issue persists, remove sensitive details from the error and [open an issue]."
+    ]
+  },
+  "support": "Help keep goproxy.io free for everyone.",
+  "qr": "Address QR code",
+  "contact": "Contact",
+  "license": "MIT License",
+  "notFound": "Page not found",
+  "home": "Home"
+}

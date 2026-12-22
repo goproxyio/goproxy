@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /llms.txt
+Allow: /agents.txt
+Allow: /agents.json
+Disallow: /sumdb/
+Disallow: /*/@v/
+Disallow: /*/@latest$
+Disallow: /github.com$
+
+Sitemap: https://goproxy.io/sitemap.xml

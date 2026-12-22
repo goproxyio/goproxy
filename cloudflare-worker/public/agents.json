@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agents-txt.com/schema/agents-json/v1.0.json",
+  "version": "1.0",
+  "standard": "https://agents-txt.com",
+  "site": {
+    "name": "goproxy.io",
+    "url": "https://goproxy.io",
+    "description": "Free public Go module proxy with checksum database support."
+  },
+  "skills": [
+    {
+      "url": "https://goproxy.io/skills/configure-goproxy/SKILL.md",
+      "description": "Configure the proxy for public Go modules, verify downloads, check private paths and restore earlier settings."
+    }
+  ]
+}

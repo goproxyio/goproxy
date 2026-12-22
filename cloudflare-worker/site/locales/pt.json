@@ -1,0 +1,74 @@
+{
+  "title": "Proxy de módulos Go e configuração de GOPROXY",
+  "description": "Obtenha módulos Go públicos, configure GOPROXY no macOS, Linux ou Windows, exclua módulos privados e verifique a conexão.",
+  "headline": [
+    "Módulos Go",
+    "no mundo inteiro"
+  ],
+  "intro": "Um proxy gratuito e de código aberto para obter e verificar módulos Go públicos.",
+  "status": "Estado",
+  "start": "Início rápido",
+  "faq": "Dúvidas",
+  "sponsor": "Apoiar",
+  "language": "Idioma",
+  "theme": "Alternar tema",
+  "menu": "Menu",
+  "copy": "Copiar",
+  "more": "Mais opções",
+  "network": "Estado da rede",
+  "refresh": "Atualizar",
+  "connection": "Conexão",
+  "proxy": "Proxy de módulos",
+  "checksum": "Base de somas de verificação",
+  "measured": "O navegador mede os tempos de resposta.",
+  "messages": {
+    "copied": "Copiado",
+    "manual": "Texto selecionado. Copie manualmente.",
+    "checking": "A verificar",
+    "online": "Disponível",
+    "failed": "Falha",
+    "probing": "A verificar os serviços…",
+    "reachable": "Todos os serviços estão disponíveis",
+    "unavailable": "Algumas verificações falharam",
+    "checked": "Verificado às"
+  },
+  "private": "Módulos privados",
+  "reset": "Repor",
+  "save": "Guarde a configuração do proxy para os próximos comandos Go neste dispositivo.",
+  "bash": "Use o proxy apenas nesta sessão do terminal no Linux ou macOS.",
+  "shell": "Use o proxy apenas nesta sessão do PowerShell.",
+  "privateHint": "Substitua o exemplo pelo prefixo do caminho dos módulos privados. Mantenha as entradas atuais de GOPRIVATE, separadas por vírgulas.",
+  "resetHint": "Remova a configuração guardada. Se também definiu GOPROXY no terminal, remova essa variável separadamente.",
+  "faqItems": {
+    "about": [
+      "O que é o goproxy.io?",
+      "Com o goproxy.io, o Go obtém informações de versões, ficheiros go.mod e código-fonte compactado de módulos públicos sem se ligar diretamente a cada repositório."
+    ],
+    "verify": [
+      "Como verificar a configuração?",
+      "Execute {check} e confirme se o resultado é {proxy}. Verifique se o terminal ou o GoLand substituem esse valor."
+    ],
+    "fallback": [
+      "Para que serve a opção direct?",
+      "Se o proxy devolver 404 ou 410, o Go tenta aceder diretamente ao repositório. Ao usar uma vírgula como separador, o download é interrompido se o tempo limite expirar ou ocorrer outro erro."
+    ],
+    "private": [
+      "Posso usar repositórios privados?",
+      "Defina GOPRIVATE antes de obter módulos privados. Por padrão, os caminhos correspondentes ignoram os proxies públicos e a base pública de somas de verificação. Se definiu GONOPROXY ou GONOSUMDB separadamente, verifique também esses valores."
+    ],
+    "sumdb": [
+      "Preciso alterar GOSUMDB?",
+      "Em geral, não. O proxy encaminha os pedidos para sum.golang.org para que o Go continue a verificar o conteúdo dos módulos."
+    ],
+    "help": [
+      "E se o download falhar?",
+      "Verifique o estado da rede, o resultado de {check}, o caminho e a versão do módulo. Se o problema persistir, remova os dados confidenciais da mensagem de erro e [comunique o problema]."
+    ]
+  },
+  "support": "Ajude a manter o goproxy.io gratuito para todos.",
+  "qr": "Código QR do endereço",
+  "contact": "Contacto",
+  "license": "Licença MIT",
+  "notFound": "Página não encontrada",
+  "home": "Início"
+}

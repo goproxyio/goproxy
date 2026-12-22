@@ -1,0 +1,8 @@
+# agents.txt
+# Standard: https://agents-txt.com
+# JSON: https://goproxy.io/agents.json
+# goproxy.io provides a free public Go module proxy. No login is needed.
+# See /llms.txt for the guide index and /llms-full.txt for all languages.
+# GET /index.md for English or use the localized Markdown links in /llms.txt.
+
+Skills: https://goproxy.io/skills/configure-goproxy/SKILL.md

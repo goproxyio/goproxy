@@ -1,0 +1,74 @@
+{
+  "title": "Proxy cho mô-đun Go và cách cấu hình GOPROXY",
+  "description": "Tải mô-đun Go công khai, cấu hình GOPROXY trên macOS, Linux hoặc Windows, loại trừ mô-đun riêng tư và kiểm tra kết nối.",
+  "headline": [
+    "Mô-đun Go",
+    "trên toàn cầu"
+  ],
+  "intro": "Proxy mã nguồn mở miễn phí giúp tải và xác minh các mô-đun Go công khai.",
+  "status": "Trạng thái",
+  "start": "Bắt đầu",
+  "faq": "Hỏi đáp",
+  "sponsor": "Ủng hộ",
+  "language": "Ngôn ngữ",
+  "theme": "Đổi giao diện",
+  "menu": "Trình đơn",
+  "copy": "Sao chép",
+  "more": "Tùy chọn khác",
+  "network": "Trạng thái mạng",
+  "refresh": "Làm mới",
+  "connection": "Kết nối",
+  "proxy": "Proxy mô-đun",
+  "checksum": "Cơ sở dữ liệu checksum",
+  "measured": "Trình duyệt của bạn đo thời gian phản hồi.",
+  "messages": {
+    "copied": "Đã sao chép",
+    "manual": "Đã chọn văn bản. Vui lòng sao chép thủ công.",
+    "checking": "Đang kiểm tra",
+    "online": "Hoạt động",
+    "failed": "Lỗi",
+    "probing": "Đang kiểm tra dịch vụ…",
+    "reachable": "Đã kết nối với mọi dịch vụ",
+    "unavailable": "Một số kiểm tra không thành công",
+    "checked": "Kiểm tra lúc"
+  },
+  "private": "Mô-đun riêng tư",
+  "reset": "Đặt lại",
+  "save": "Lưu cấu hình proxy cho các lệnh Go tiếp theo trên máy này.",
+  "bash": "Chỉ dùng proxy trong phiên terminal hiện tại trên Linux hoặc macOS.",
+  "shell": "Chỉ dùng proxy trong phiên PowerShell hiện tại.",
+  "privateHint": "Thay ví dụ bằng tiền tố đường dẫn mô-đun riêng tư của bạn. Giữ các giá trị GOPRIVATE hiện có và phân cách bằng dấu phẩy.",
+  "resetHint": "Xóa cấu hình proxy đã lưu. Nếu đã đặt GOPROXY trong shell, hãy xóa riêng biến đó.",
+  "faqItems": {
+    "about": [
+      "goproxy.io là gì?",
+      "goproxy.io giúp Go tải thông tin phiên bản, tệp go.mod và mã nguồn nén của các mô-đun công khai mà không cần kết nối trực tiếp với từng kho mã."
+    ],
+    "verify": [
+      "Làm sao để kiểm tra cấu hình?",
+      "Chạy {check} và kiểm tra xem kết quả có phải là {proxy} không. Kiểm tra xem shell hoặc GoLand có ghi đè cấu hình này không."
+    ],
+    "fallback": [
+      "“direct” có tác dụng gì?",
+      "Khi proxy trả về mã 404 hoặc 410, Go thử truy cập trực tiếp kho mã. Nếu dùng dấu phẩy làm dấu phân cách, Go sẽ dừng tải khi hết thời gian chờ hoặc gặp lỗi khác."
+    ],
+    "private": [
+      "Tôi có thể dùng kho mã riêng tư không?",
+      "Đặt GOPRIVATE trước khi tải mô-đun riêng tư. Theo mặc định, các đường dẫn khớp sẽ bỏ qua proxy công khai và cơ sở dữ liệu checksum công khai. Kiểm tra cả GONOPROXY và GONOSUMDB nếu bạn đã đặt riêng."
+    ],
+    "sumdb": [
+      "Tôi có cần thay đổi GOSUMDB không?",
+      "Thông thường là không. Proxy chuyển tiếp yêu cầu đến sum.golang.org để Go tiếp tục xác minh nội dung mô-đun."
+    ],
+    "help": [
+      "Phải làm gì nếu tải không thành công?",
+      "Kiểm tra trạng thái mạng, kết quả của {check}, đường dẫn và phiên bản mô-đun. Nếu lỗi vẫn còn, hãy xóa thông tin nhạy cảm khỏi thông báo lỗi rồi [báo lỗi]."
+    ]
+  },
+  "support": "Giúp duy trì goproxy.io miễn phí cho mọi người.",
+  "qr": "Mã QR của địa chỉ",
+  "contact": "Liên hệ",
+  "license": "Giấy phép MIT",
+  "notFound": "Không tìm thấy trang",
+  "home": "Trang chủ"
+}

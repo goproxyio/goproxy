@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node site/build.mjs && node --test cache.test.mjs site.test.mjs"
+  }
+}

@@ -1,0 +1,26 @@
+/sw.js
+  Cache-Control: no-store
+  Cloudflare-CDN-Cache-Control: no-store
+
+/agents.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/agents.json
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Link: </llms-full.txt>; rel="alternate"; type="text/plain"
+
+/skills/configure-goproxy/SKILL.md
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Link: </llms.txt>; rel="describedby"
+
+/sitemap.xml
+  Content-Type: application/xml; charset=utf-8

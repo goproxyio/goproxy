@@ -1,0 +1,74 @@
+{
+  "title": "Go-Modulproxy und GOPROXY einrichten",
+  "description": "Öffentliche Go-Module herunterladen, GOPROXY für macOS, Linux oder Windows einrichten, private Module ausschließen und die Verbindung prüfen.",
+  "headline": [
+    "Go-Module",
+    "weltweit laden"
+  ],
+  "intro": "Ein kostenloser Open-Source-Proxy zum Herunterladen und Prüfen öffentlicher Go-Module.",
+  "status": "Status",
+  "start": "Schnellstart",
+  "faq": "FAQ",
+  "sponsor": "Spenden",
+  "language": "Sprache",
+  "theme": "Farbschema wechseln",
+  "menu": "Menü",
+  "copy": "Kopieren",
+  "more": "Weitere Optionen",
+  "network": "Netzwerkstatus",
+  "refresh": "Aktualisieren",
+  "connection": "Verbindung",
+  "proxy": "Modulproxy",
+  "checksum": "Prüfsummendatenbank",
+  "measured": "Die Antwortzeiten werden in deinem Browser gemessen.",
+  "messages": {
+    "copied": "Kopiert",
+    "manual": "Text markiert. Bitte manuell kopieren.",
+    "checking": "Prüfung läuft",
+    "online": "Erreichbar",
+    "failed": "Fehler",
+    "probing": "Dienste werden geprüft …",
+    "reachable": "Alle Dienste erreichbar",
+    "unavailable": "Einige Prüfungen sind fehlgeschlagen",
+    "checked": "Geprüft um"
+  },
+  "private": "Private Module",
+  "reset": "Zurücksetzen",
+  "save": "Speichere die Einstellung für künftige Go-Befehle auf diesem Gerät.",
+  "bash": "Verwende den Proxy nur in der aktuellen Terminalsitzung unter Linux oder macOS.",
+  "shell": "Verwende den Proxy nur in der aktuellen PowerShell-Sitzung.",
+  "privateHint": "Ersetze das Beispiel durch das Pfadpräfix deiner privaten Module. Behalte vorhandene GOPRIVATE-Einträge bei und trenne sie durch Kommas.",
+  "resetHint": "Entferne die gespeicherte Einstellung. Falls GOPROXY auch in der Shell gesetzt ist, entferne die Variable dort separat.",
+  "faqItems": {
+    "about": [
+      "Was ist goproxy.io?",
+      "Über goproxy.io lädt Go Versionsinformationen, go.mod-Dateien und Quellcodearchive öffentlicher Module, ohne jedes Repository direkt kontaktieren zu müssen."
+    ],
+    "verify": [
+      "Wie prüfe ich die Konfiguration?",
+      "Führe {check} aus. Die Ausgabe sollte {proxy} lauten. Prüfe, ob deine Shell oder GoLand die Einstellung überschreibt."
+    ],
+    "fallback": [
+      "Was bewirkt „direct“?",
+      "Bei HTTP 404 oder 410 versucht Go, direkt auf das Repository zuzugreifen. Bei einem Komma als Trennzeichen beenden Zeitüberschreitungen und andere Fehler den Download."
+    ],
+    "private": [
+      "Wie verwende ich private Repositorys?",
+      "Setze vor dem Download GOPRIVATE. Passende Modulpfade umgehen standardmäßig öffentliche Proxys und die öffentliche Prüfsummendatenbank. Prüfe auch GONOPROXY und GONOSUMDB, falls du sie separat gesetzt hast."
+    ],
+    "sumdb": [
+      "Muss ich GOSUMDB ändern?",
+      "Normalerweise nicht. Der Proxy leitet Anfragen an sum.golang.org weiter, sodass Go den Modulinhalt überprüfen kann."
+    ],
+    "help": [
+      "Was tun, wenn der Download fehlschlägt?",
+      "Prüfe den Netzwerkstatus, die Ausgabe von {check}, den Modulpfad und die Version. Falls das Problem weiter besteht, entferne vertrauliche Daten aus der Fehlermeldung und [melde das Problem]."
+    ]
+  },
+  "support": "Hilf mit, goproxy.io für alle kostenlos zu halten.",
+  "qr": "QR-Code der Adresse",
+  "contact": "Kontakt",
+  "license": "MIT-Lizenz",
+  "notFound": "Seite nicht gefunden",
+  "home": "Startseite"
+}
